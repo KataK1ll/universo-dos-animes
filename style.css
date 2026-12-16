@@ -1,0 +1,83 @@
+body {
+    background-color:#101510 ;
+    color:white ;
+    background-image: url("images/imagem\ fundo\ zoro\ 1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+
+    text-align: center;
+}
+
+section {
+    width: 90%;
+    max-width: 650px;
+    background-color: #1e2421;
+    color: #f1f5f2;
+    box-sizing: border-box; 
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #2ecc71;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.lista-habilidades {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.lista-habilidades li {
+    margin-bottom: 14px;
+    line-height: 1.5;
+    border-left: 3px solid #2ecc71;
+    padding-left: 12px;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.habilidade-titulo {
+    color: #2ecc71;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin-right: 4px;
+    background-color: rgba(46, 204, 113, 0.15);
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    
+}    
+
+.subtitulo-habilidade {
+    font-weight: normal;
+    opacity: 0.8;
+}    
+
+img {
+
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #2ecc71;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 10px rgba(46, 204, 113, 0.4);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
